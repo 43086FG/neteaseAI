@@ -1,0 +1,24 @@
+# ---- .NET 构建产物 ----
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+
+# ---- 打包 / 发行产物 ----
+*.zip
+*.7z
+*.msi
+*.exe
+*.pdb
+
+# ---- 本地运行与调试残留 ----
+logs/
+__pycache__/
+*.log
+.trae/
+
+# ---- 第三方本地 MCP 服务（不属于本客户端源码） ----
+mod-debug-bridge-main/
+mod-debug-bridge/

@@ -1,0 +1,49 @@
+本地 AI 工作台（LocalAIAgent）自定义许可条款
+版本 1.0，适用于本仓库全部源码、资源与发行包
+著作权人：43086FG
+
+一、授权范围（仅限个人使用）
+1. 允许任何自然人免费下载、复制、安装、运行本软件，用于个人学习、研究与自用。
+2. 允许为本机自用目的修改源码，修改后的版本仅可在本人设备上使用。
+3. 允许在保留本许可文件与作者署名（43086FG）完整内容的前提下，将本软件原样分享给他人用于个人使用。
+
+二、禁止事项（禁止任何商业用途）
+1. 严禁将本软件（含全部或部分源码、编译产物、发行包、图标等资源）用于任何直接或间接的商业用途，
+   包括但不限于：销售、出租、付费分发、随商业产品销售、作为付费服务或产品的组成部分、
+   在商业组织内部的生产经营活动中使用、以本软件提供有偿技术支持或外包服务。
+2. 严禁在任何应用商店、软件分发平台、网盘付费渠道或其他以营利为目的的渠道上架、分发本软件。
+3. 严禁移除、篡改或隐藏本软件中的作者署名、版权声明与本许可条款。
+4. 严禁将本软件或其衍生作品以本许可之外的条款（包括任何开源许可、商业许可）再次授权给第三方。
+
+三、免责声明
+1. 本软件按“现状”提供，不附带任何明示或默示的担保，包括但不限于适销性、特定用途适用性与不侵权担保。
+2. 因使用或无法使用本软件而产生的任何直接或间接损失（含数据丢失、业务中断、设备损坏等），
+   作者不承担任何责任；使用前请自行备份重要数据。
+3. 使用者应自行确保其对所操作的目录、文件与第三方服务（模型 API、MCP 服务等）拥有合法权限，
+   并自行承担由此产生的费用与合规责任。
+
+四、其他
+1. 本许可未授予商标使用权，未经书面许可不得使用作者名称与图标用于推广。
+2. 违反本条款的授权自违反之日起自动终止，使用者须立即停止使用并删除全部副本。
+3. 本条款的解释与争议解决适用中华人民共和国法律。
+
+---
+
+LocalAIAgent Custom License (Personal Use Only, No Commercial Use)
+
+Copyright (c) 2026 43086FG. All rights reserved.
+
+1. GRANT — You may download, copy, install and run this software free of charge for personal,
+   non-commercial use, and modify it for your own personal use on your own devices. You may
+   redistribute unmodified copies for personal use only, provided this license and the author
+   attribution (43086FG) are kept intact.
+2. NO COMMERCIAL USE — Any commercial use is strictly prohibited, including but not limited to
+   selling, renting, paid distribution, bundling with commercial products, use in business
+   operations, or providing paid services based on this software. Publishing this software on
+   any commercial store or monetized distribution channel is prohibited.
+3. ATTRIBUTION — You must not remove, alter or obscure the author attribution, copyright notice
+   or this license.
+4. NO RELICENSE — You may not license this software or derivative works under any other terms.
+5. DISCLAIMER — THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+   ARISING FROM THE USE OF THE SOFTWARE.
